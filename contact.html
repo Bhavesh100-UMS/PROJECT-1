@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b17">
+  <meta name="description" content="Get in touch with the Bhavesh project.">
+  <title>Contact Bhavesh</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#090b17;color:#f7f7ff}*{box-sizing:border-box}
+    body{min-height:100vh;margin:0;display:grid;place-items:center;padding:90px 20px 36px;background:radial-gradient(ellipse at 18% 18%,#5a39c94a 0,transparent 38%),radial-gradient(ellipse at 82% 78%,#07c9c02b 0,transparent 36%),#090b17}
+    .site-nav{position:fixed;z-index:2;top:22px;left:50%;transform:translateX(-50%);display:flex;gap:5px;padding:6px;border:1px solid #ffffff20;border-radius:999px;background:#10111bd9;backdrop-filter:blur(16px)}.site-nav a{padding:9px 14px;border-radius:999px;color:#b8b9ca;text-decoration:none;font-size:13px;transition:background .2s,color .2s}.site-nav a:hover,.site-nav a[aria-current=page]{background:#ffffff12;color:#fff}
+    .orb{position:fixed;width:24rem;aspect-ratio:1;border-radius:50%;filter:blur(85px);opacity:.25;pointer-events:none}.one{background:#8a5cff;top:-12rem;left:-8rem}.two{background:#00d5c0;bottom:-15rem;right:-8rem}
+    main{position:relative;width:min(650px,100%);padding:clamp(2rem,7vw,4.2rem);border:1px solid #ffffff1c;border-radius:28px;background:linear-gradient(145deg,#ffffff11,#ffffff05);box-shadow:0 30px 100px #0008,inset 0 1px #ffffff12;backdrop-filter:blur(18px);animation:arrive .7s ease-out both}
+    .eyebrow{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 1.2rem;padding:.55rem .85rem;border:1px solid #ffffff20;border-radius:999px;color:#c4c5db;font-size:.72rem;font-weight:650;letter-spacing:.14em;text-transform:uppercase}.spark{color:#9d83ff}
+    h1{margin:0;font-size:clamp(2.8rem,9vw,4.5rem);letter-spacing:-.07em;line-height:1}h1 span{color:transparent;background:linear-gradient(100deg,#a78bfa,#f5a8d7 55%,#67e8d5);background-clip:text;-webkit-background-clip:text}.intro{margin:1.1rem 0 1.8rem;color:#b7b8c8;line-height:1.7}
+    label{display:block;margin:15px 0 7px;color:#d8d7e3;font-size:.85rem;font-weight:600}input,textarea{width:100%;border:1px solid #ffffff1b;border-radius:12px;background:#0d0e19a8;color:#f7f7ff;padding:12px 14px;font:inherit;outline:none;transition:border .2s,box-shadow .2s}input:focus,textarea:focus{border-color:#a38aff99;box-shadow:0 0 0 3px #a38aff1b}textarea{min-height:130px;resize:vertical}.actions{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}.actions button{border:0;border-radius:999px;padding:12px 18px;background:linear-gradient(110deg,#a78bfa,#67e8d5);color:#10111b;font:inherit;font-size:.88rem;font-weight:750;cursor:pointer}.note{margin:16px 0 0;color:#898a9d;font-size:.8rem;line-height:1.55}.result{color:#92e6cd;font-size:.85rem}
+    @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation"><a href="hello%20world.html">Home</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <div class="orb one" aria-hidden="true"></div><div class="orb two" aria-hidden="true"></div>
+  <main>
+    <p class="eyebrow"><span class="spark" aria-hidden="true">✦</span> We’d love to hear from you</p>
+    <h1>Send a <span>note.</span></h1>
+    <p class="intro">Have an idea, a question, or feedback about Bhavesh? Write a message below and copy it to send through your preferred email or messaging app.</p>
+    <form id="contact-form">
+      <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="What should we call you?">
+      <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="message">Your message</label><textarea id="message" name="message" required placeholder="Tell us what’s on your mind…"></textarea>
+      <div class="actions"><button type="submit">Copy message ↗</button><span class="result" id="result" role="status"></span></div>
+    </form>
+    <p class="note">This page doesn’t send or store messages. Copying keeps your note on your device until you choose where to send it.</p>
+  </main>
+  <script>
+    document.querySelector('#contact-form').addEventListener('submit',async event=>{event.preventDefault();const form=event.currentTarget;const data=new FormData(form);const text=`Message about Bhavesh\nFrom: ${data.get('name')} <${data.get('email')}>\n\n${data.get('message')}`;const result=document.querySelector('#result');try{await navigator.clipboard.writeText(text);result.textContent='Message copied to your clipboard.'}catch{result.textContent='Clipboard access is unavailable here. Select and copy your message manually.'}});
+  </script>
+</body>
+</html>

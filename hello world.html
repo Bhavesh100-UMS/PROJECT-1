@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b17">
-  <meta name="description" content="A little hello from the web.">
-  <title>hello.</title>
+  <meta name="description" content="Welcome to Bhavesh, your friendly AI companion.">
+  <title>Hi, Bhavesh.</title>
   <style>
     :root {
       color-scheme: dark;
@@ -102,6 +102,33 @@
       border-radius: 2px;
     }
 
+    .site-nav {
+      position: fixed;
+      z-index: 2;
+      top: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 5px;
+      padding: 6px;
+      border: 1px solid #ffffff20;
+      border-radius: 999px;
+      background: #10111bd9;
+      backdrop-filter: blur(16px);
+    }
+    .site-nav a {
+      padding: 9px 14px;
+      border-radius: 999px;
+      color: #b8b9ca;
+      text-decoration: none;
+      font-size: 13px;
+      transition: background .2s, color .2s;
+    }
+    .site-nav a:hover, .site-nav a[aria-current="page"] {
+      background: #ffffff12;
+      color: #fff;
+    }
+
     @keyframes arrive {
       from { opacity: 0; transform: translateY(18px) scale(.985); }
       to { opacity: 1; transform: translateY(0) scale(1); }
@@ -115,12 +142,17 @@
   </style>
 </head>
 <body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="hello%20world.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
   <div class="orb one" aria-hidden="true"></div>
   <div class="orb two" aria-hidden="true"></div>
   <main>
     <p class="eyebrow"><span class="spark" aria-hidden="true">✦</span> A tiny beginning</p>
-    <h1>Hello,<span>world.</span></h1>
-    <p class="message">A little page, a fresh start, and a whole lot of possibility. Glad you’re here.</p>
+    <h1>Hi, <span>Bhavesh.</span></h1>
+    <p class="message">Your friendly AI companion is ready to help you explore ideas, find answers, and make something great.</p>
     <hr class="rule">
   </main>
 </body>
