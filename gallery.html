@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b17">
+  <meta name="description" content="A collection of ideas and inspiration from Bhavesh.">
+  <title>Gallery — Bhavesh</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#090b17;color:#f7f7ff}*{box-sizing:border-box}
+    body{min-height:100vh;margin:0;padding:108px 22px 54px;background:radial-gradient(ellipse at 16% 12%,#5a39c92e 0,transparent 36%),radial-gradient(ellipse at 90% 80%,#07c9c01c 0,transparent 36%),#090b17}
+    .site-nav{position:fixed;z-index:3;top:22px;left:50%;transform:translateX(-50%);display:flex;gap:5px;padding:6px;border:1px solid #ffffff20;border-radius:999px;background:#10111bd9;backdrop-filter:blur(16px)}.site-nav a{padding:9px 14px;border-radius:999px;color:#b8b9ca;text-decoration:none;font-size:13px;white-space:nowrap}.site-nav a:hover,.site-nav a[aria-current=page]{background:#ffffff12;color:#fff}
+    main{width:min(1000px,100%);margin:auto;animation:rise .7s ease-out both}.intro{text-align:center;margin:0 auto 36px}.eyebrow{display:inline-block;margin:0 0 14px;padding:9px 13px;border:1px solid #ffffff20;border-radius:999px;color:#c4c5db;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.eyebrow b{color:#a78bfa;margin-right:6px}h1{margin:0;font-size:clamp(3rem,9vw,5.3rem);line-height:1;letter-spacing:-.075em}h1 span{color:transparent;background:linear-gradient(100deg,#a78bfa,#f5a8d7 52%,#67e8d5);background-clip:text;-webkit-background-clip:text}.intro p{max-width:520px;margin:16px auto 0;color:#aaacc3;line-height:1.7}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.card{overflow:hidden;border:1px solid #ffffff1c;border-radius:19px;background:#ffffff08;box-shadow:0 18px 50px #0003;transition:transform .22s,border-color .22s}.card:hover{transform:translateY(-5px);border-color:#ffffff40}.art{position:relative;display:grid;place-items:center;aspect-ratio:1.35;overflow:hidden;isolation:isolate}.art:before,.art:after{content:"";position:absolute;z-index:-1;border-radius:50%}
+    .violet{background:radial-gradient(ellipse at 50% 120%,#6645b6,transparent 60%),linear-gradient(145deg,#171b37,#302552)}.violet:before{width:43%;aspect-ratio:1;background:linear-gradient(140deg,#f1a9dc,#9275ff);box-shadow:0 0 55px #a78bfa99;transform:translate(-30%,-3%)}.violet:after{width:30%;aspect-ratio:1;border:1px solid #ffffff9c;transform:translate(70%,40%);box-shadow:0 0 0 13px #ffffff0a,0 0 0 27px #ffffff08}
+    .sunrise{background:linear-gradient(#182848 0%,#564174 59%,#df9298)}.sunrise:before{width:33%;aspect-ratio:1;background:#ffd49e;box-shadow:0 0 48px #ffce9d99;transform:translateY(-18%)}.sunrise:after{width:150%;height:43%;bottom:-24%;left:-25%;border-radius:50% 50% 0 0;background:linear-gradient(#dc9a9e,#604873)}
+    .teal{background:radial-gradient(ellipse at 50% 100%,#1c8b82,#173c4a 50%,#172034)}.teal:before{width:43%;height:72%;border-radius:50% 50% 38% 38%;background:linear-gradient(135deg,#83ede0,#269b9f 58%,#174b65);box-shadow:0 0 48px #5bdac75c;transform:translateY(23%)}.teal:after{width:40%;height:3px;border-radius:5px;background:#f4e7ba;transform:rotate(-35deg) translate(18%,-350%);box-shadow:0 -15px #f4e7ba77,0 15px #f4e7ba55}
+    .pink{background:linear-gradient(155deg,#211946,#773a77 53%,#ed9b9d)}.pink:before{width:39%;aspect-ratio:1;border:2px solid #f5c9e5;background:radial-gradient(circle at 35% 35%,#ffe0e9,#db7cbd 42%,#7254ae 74%);box-shadow:0 0 50px #ec83d699}.pink:after{width:75%;height:70%;border:1px solid #ffffff7a;transform:rotate(-25deg) scaleY(.35);box-shadow:0 0 0 13px #ffffff08}
+    .leaf{background:linear-gradient(140deg,#173b42,#205e63 45%,#d69285)}.leaf:before{width:57%;height:37%;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#f2cb9c,#de8191 58%,#985cae);transform:rotate(-32deg);box-shadow:12px 20px 50px #100d2970}.leaf:after{width:7px;height:73%;border-radius:8px;background:#d3c49d;transform:rotate(28deg) translate(95%,5%)}
+    .orbit{background:radial-gradient(ellipse at 50% 120%,#303c86,#20224d 55%,#15172a)}.orbit:before{width:42%;aspect-ratio:1;background:radial-gradient(circle at 35% 30%,#f3f0ff,#9e9bee 32%,#5459ad 76%);box-shadow:0 0 48px #a6a5ff77}.orbit:after{width:70%;height:70%;border:1px solid #c9ccff88;transform:rotate(-25deg) scaleY(.34);box-shadow:0 0 0 13px #ffffff08}
+    .caption{padding:15px 17px 17px}.caption h2{margin:0 0 6px;font-size:15px}.caption p{margin:0;color:#9fa1b4;font-size:13px;line-height:1.55}.foot{text-align:center;margin:28px 0 0;color:#85879c;font-size:13px}.foot a{color:#c4b6ff;text-decoration:none}.foot a:hover{text-decoration:underline}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){body{padding:96px 15px 36px}.grid{grid-template-columns:1fr;gap:13px}.art{aspect-ratio:1.5}.site-nav a{padding:8px 11px;font-size:12px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a></nav>
+  <main>
+    <header class="intro"><div class="eyebrow"><b>✦</b> A collection of little sparks</div><h1>Idea <span>Gallery.</span></h1><p>A few colorful scenes to celebrate curiosity, fresh starts, and all the things we can imagine together.</p></header>
+    <section class="grid" aria-label="Gallery of ideas">
+      <article class="card"><div class="art violet" role="img" aria-label="A glowing violet orb and floating ring"></div><div class="caption"><h2>Bright ideas</h2><p>Every big thing begins with a small spark.</p></div></article>
+      <article class="card"><div class="art sunrise" role="img" aria-label="A warm sun rising over layered hills"></div><div class="caption"><h2>New beginnings</h2><p>A little light can change the whole view.</p></div></article>
+      <article class="card"><div class="art teal" role="img" aria-label="A turquoise abstract sculpture against a calm backdrop"></div><div class="caption"><h2>Quiet focus</h2><p>Make room to think, learn, and grow.</p></div></article>
+      <article class="card"><div class="art pink" role="img" aria-label="A luminous pink and lavender planet"></div><div class="caption"><h2>Big dreams</h2><p>Let your imagination wander a little farther.</p></div></article>
+      <article class="card"><div class="art leaf" role="img" aria-label="A flowing abstract leaf in warm sunset colors"></div><div class="caption"><h2>Make something</h2><p>Curiosity turns into wonderful things.</p></div></article>
+      <article class="card"><div class="art orbit" role="img" aria-label="A glowing lavender sphere surrounded by an orbit"></div><div class="caption"><h2>Stay curious</h2><p>There’s always something new to discover.</p></div></article>
+    </section>
+    <p class="foot">Want to know more? <a href="about.html">Meet Bhavesh</a> or <a href="contact.html">send a note</a>.</p>
+  </main>
+</body>
+</html>
